@@ -1,0 +1,12 @@
+[Unit]
+Description=BA Escuela Auth on Network Change
+After=network.target
+Wants=network.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/bin/ba-escuela-auth.sh
+RemainAfterExit=no
+StandardOutput=journal
+StandardError=journal

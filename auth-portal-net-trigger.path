@@ -1,0 +1,6 @@
+[Path]
+PathChanged=/sys/class/net/
+Unit=ba-escuela-auth-trigger.service
+
+[Install]
+WantedBy=multi-user.target
